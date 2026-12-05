@@ -6,32 +6,32 @@
     <language>it-IT</language>
     <link>https://sirblueriver.github.io/rassegna_stampa/</link>
     <item>
-      <title>01 - Capital News — Edizione delle ore 08:00</title>
+      <title>01 - Capital News — Edizione delle ore 16:00</title>
       <guid isPermaLink="false">rassegna-stampa-01</guid>
-      <pubDate>Sat, 05 Dec 2026 07:00:00 +0000</pubDate>
-      <description>Capital News: Edizione delle ore 08:00</description>
-      <enclosure url="https://media.capital.it/2026/12/05/episodes/grnews/grnews_20261205_080000.mp3" type="audio/mpeg" length="0" />
+      <pubDate>Sat, 05 Dec 2026 15:00:00 +0000</pubDate>
+      <description>Capital News: Edizione delle ore 16:00</description>
+      <enclosure url="https://media.capital.it/2026/12/05/episodes/grnews/grnews_20261205_160000.mp3" type="audio/mpeg" length="0" />
     </item>
     <item>
-      <title>02 - Giornale Orario RTL 102.5 — Edizione delle 08</title>
+      <title>02 - Giornale Orario RTL 102.5 — Edizione delle 17</title>
       <guid isPermaLink="false">rassegna-stampa-02</guid>
-      <pubDate>Sat, 05 Dec 2026 06:06:02 +0000</pubDate>
-      <description>Giornale Orario RTL 102.5: Edizione delle 08</description>
-      <enclosure url="https://podcast-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/vod/qDxrQi3Q9gIe/mp3_128_48000_2.mp3" type="audio/mpeg" length="0" />
+      <pubDate>Sat, 05 Dec 2026 15:04:17 +0000</pubDate>
+      <description>Giornale Orario RTL 102.5: Edizione delle 17</description>
+      <enclosure url="https://podcast-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/vod/LxYwxQy0hoCq/mp3_128_48000_2.mp3" type="audio/mpeg" length="0" />
     </item>
     <item>
-      <title>03 - Il Calcio del Giorno — FLASH ore 18.00: Juventus, Yildiz torna parzialmente in gruppo, Gila svela il retroscena Milan-Inter, rinnovi Inter in salita</title>
+      <title>03 - Il Calcio del Giorno — FLASH: Juventus, Scamacca è il preferito di Spalletti, Milan pronto a 80 milioni per Endrick, Barcellona perde Yamal</title>
       <guid isPermaLink="false">rassegna-stampa-03</guid>
-      <pubDate>Fri, 04 Dec 2026 15:50:02 +0000</pubDate>
-      <description>Il Calcio del Giorno: FLASH ore 18.00: Juventus, Yildiz torna parzialmente in gruppo, Gila svela il retroscena Milan-Inter, rinnovi Inter in salita</description>
-      <enclosure url="https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76856289/podcast_1.mp3" type="audio/mpeg" length="0" />
+      <pubDate>Sat, 05 Dec 2026 08:58:27 +0000</pubDate>
+      <description>Il Calcio del Giorno: FLASH: Juventus, Scamacca è il preferito di Spalletti, Milan pronto a 80 milioni per Endrick, Barcellona perde Yamal</description>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76871529/podcast_2.mp3" type="audio/mpeg" length="0" />
     </item>
     <item>
-      <title>04 - Sky TG24 — Sky TG24: le notizie delle 23.12</title>
+      <title>04 - Sky TG24 — Sky TG24: le notizie delle 14.12</title>
       <guid isPermaLink="false">rassegna-stampa-04</guid>
-      <pubDate>Fri, 04 Dec 2026 23:40:05 +0000</pubDate>
-      <description>Sky TG24: Sky TG24: le notizie delle 23.12</description>
-      <enclosure url="https://traffic.megaphone.fm/SIS7917127658.mp3" type="audio/mpeg" length="0" />
+      <pubDate>Sat, 05 Dec 2026 14:30:05 +0000</pubDate>
+      <description>Sky TG24: Sky TG24: le notizie delle 14.12</description>
+      <enclosure url="https://traffic.megaphone.fm/SIS4899374610.mp3" type="audio/mpeg" length="0" />
     </item>
     <item>
       <title>05 - Mister Gadget Daily — 05 Dic: Privacy, l’Apple Watch sotto esame per i riassunti audio</title>
@@ -41,11 +41,11 @@
       <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/NEXTDP4487682070.mp3" type="audio/mpeg" length="0" />
     </item>
     <item>
-      <title>06 - Rai GR1 — GR 1 ore 19:00 del 04/12/2026</title>
+      <title>06 - Rai GR1 — GR 1 ore 14:00 del 05/12/2026</title>
       <guid isPermaLink="false">rassegna-stampa-06</guid>
-      <pubDate>Fri, 04 Dec 2026 18:36:00 +0000</pubDate>
-      <description>Rai GR1: GR 1 ore 19:00 del 04/12/2026</description>
-      <enclosure url="https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/gr1_audiocut/31008365_1800.mp3" type="audio/mpeg" length="0" />
+      <pubDate>Sat, 05 Dec 2026 13:20:00 +0000</pubDate>
+      <description>Rai GR1: GR 1 ore 14:00 del 05/12/2026</description>
+      <enclosure url="https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/gr1_audiocut/31012783_1800.mp3" type="audio/mpeg" length="0" />
     </item>
     <item>
       <title>07 - Gong! — MARVEL'S IRON MAN: Un trailer CONVINCENTE | Episodio 493</title>
@@ -62,11 +62,11 @@
       <enclosure url="https://api.spreaker.com/download/episode/76859678/file_radio_633124980_2026_12_04_19_08_mentana.mp3" type="audio/mpeg" length="0" />
     </item>
     <item>
-      <title>09 - TMW News — Ep. 1162 - Gasp l'ha fatto ancora. Ma la prossima partita di Soulé è per il rinnovo</title>
+      <title>09 - TMW News — Ep. 1163 - Incedibile: l'Inter ha già deciso il suo futuro insieme a Pio Esposito</title>
       <guid isPermaLink="false">rassegna-stampa-09</guid>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-      <description>TMW News: Ep. 1162 - Gasp l'ha fatto ancora. Ma la prossima partita di Soulé è per il rinnovo</description>
-      <enclosure url="https://aod.tmwradio.com/0/150/d6/d62460e176678597f7635a969d23bbcc-52088-1796290323.mp3?awCollectionId=tmw-podcast" type="audio/mpeg" length="0" />
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+      <description>TMW News: Ep. 1163 - Incedibile: l'Inter ha già deciso il suo futuro insieme a Pio Esposito</description>
+      <enclosure url="https://aod.tmwradio.com/0/150/56/566326f0843bd57449e9d2592e916253-56199-1796290362.mp3?awCollectionId=tmw-podcast" type="audio/mpeg" length="0" />
     </item>
   </channel>
 </rss>
