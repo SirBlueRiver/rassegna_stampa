@@ -6,32 +6,32 @@
     <language>it-IT</language>
     <link>https://sirblueriver.github.io/rassegna_stampa/</link>
     <item>
-      <title>01 - Capital News — Edizione delle ore 16:00</title>
+      <title>01 - Capital News — Edizione delle ore 20:00</title>
       <guid isPermaLink="false">rassegna-stampa-01</guid>
-      <pubDate>Wed, 16 Dec 2026 15:00:00 +0000</pubDate>
-      <description>Capital News: Edizione delle ore 16:00</description>
-      <enclosure url="https://media.capital.it/2026/12/16/episodes/grnews/grnews_20261216_160000.mp3" type="audio/mpeg" length="0" />
+      <pubDate>Wed, 16 Dec 2026 19:00:00 +0000</pubDate>
+      <description>Capital News: Edizione delle ore 20:00</description>
+      <enclosure url="https://media.capital.it/2026/12/16/episodes/grnews/grnews_20261216_200000.mp3" type="audio/mpeg" length="0" />
     </item>
     <item>
-      <title>02 - Giornale Orario RTL 102.5 — Edizione delle 15</title>
+      <title>02 - Giornale Orario RTL 102.5 — Edizione delle 23</title>
       <guid isPermaLink="false">rassegna-stampa-02</guid>
-      <pubDate>Wed, 16 Dec 2026 13:03:48 +0000</pubDate>
-      <description>Giornale Orario RTL 102.5: Edizione delle 15</description>
-      <enclosure url="https://podcast-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/vod/iizsfAyLtMlo/mp3_128_48000_2.mp3" type="audio/mpeg" length="0" />
+      <pubDate>Wed, 16 Dec 2026 21:03:45 +0000</pubDate>
+      <description>Giornale Orario RTL 102.5: Edizione delle 23</description>
+      <enclosure url="https://podcast-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/vod/LInMlZ7Bp80R/mp3_128_48000_2.mp3" type="audio/mpeg" length="0" />
     </item>
     <item>
-      <title>03 - Il Calcio del Giorno — FLASH ore 12.00: Juventus, tensioni nello spogliatoio e ipotesi ritiro, Milan su Nagida, Cagliari finisce l'era Giulini</title>
+      <title>03 - Il Calcio del Giorno — FLASH ore 18.00: Juventus, intreccio Sorloth-Varela-David con l'Atletico, Milan recupera Loftus-Cheek, Bologna in ansia per Orsolini</title>
       <guid isPermaLink="false">rassegna-stampa-03</guid>
-      <pubDate>Wed, 16 Dec 2026 09:37:26 +0000</pubDate>
-      <description>Il Calcio del Giorno: FLASH ore 12.00: Juventus, tensioni nello spogliatoio e ipotesi ritiro, Milan su Nagida, Cagliari finisce l'era Giulini</description>
-      <enclosure url="https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77091208/podcast_2.mp3" type="audio/mpeg" length="0" />
+      <pubDate>Wed, 16 Dec 2026 16:25:02 +0000</pubDate>
+      <description>Il Calcio del Giorno: FLASH ore 18.00: Juventus, intreccio Sorloth-Varela-David con l'Atletico, Milan recupera Loftus-Cheek, Bologna in ansia per Orsolini</description>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77095614/podcast_3.mp3" type="audio/mpeg" length="0" />
     </item>
     <item>
-      <title>04 - Sky TG24 — Sky TG24: le notizie delle 14.13</title>
+      <title>04 - Sky TG24 — Sky TG24: le notizie delle 22.12</title>
       <guid isPermaLink="false">rassegna-stampa-04</guid>
-      <pubDate>Wed, 16 Dec 2026 13:34:13 +0000</pubDate>
-      <description>Sky TG24: Sky TG24: le notizie delle 14.13</description>
-      <enclosure url="https://traffic.megaphone.fm/SIS5524995330.mp3" type="audio/mpeg" length="0" />
+      <pubDate>Wed, 16 Dec 2026 22:00:04 +0000</pubDate>
+      <description>Sky TG24: Sky TG24: le notizie delle 22.12</description>
+      <enclosure url="https://traffic.megaphone.fm/SIS1959291528.mp3" type="audio/mpeg" length="0" />
     </item>
     <item>
       <title>05 - Mister Gadget Daily — 16 Dic: Warren Buffett lascia 100mila dollari a ciascun ex dipendente</title>
@@ -41,11 +41,11 @@
       <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/NEXTDP2830430984.mp3" type="audio/mpeg" length="0" />
     </item>
     <item>
-      <title>06 - Rai GR1 — GR 1 ore 10:00 del 16/12/2026</title>
+      <title>06 - Rai GR1 — GR 1 ore 19:00 del 16/12/2026</title>
       <guid isPermaLink="false">rassegna-stampa-06</guid>
-      <pubDate>Wed, 16 Dec 2026 09:16:00 +0000</pubDate>
-      <description>Rai GR1: GR 1 ore 10:00 del 16/12/2026</description>
-      <enclosure url="https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/gr1_audiocut/31098885_1800.mp3" type="audio/mpeg" length="0" />
+      <pubDate>Wed, 16 Dec 2026 18:28:00 +0000</pubDate>
+      <description>Rai GR1: GR 1 ore 19:00 del 16/12/2026</description>
+      <enclosure url="https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/gr1_audiocut/31104376_1800.mp3" type="audio/mpeg" length="0" />
     </item>
     <item>
       <title>07 - Gong! — KIRBY AND THE WORLD BEYOND: Trailer, Data e il caso della Game Key Card | Episodio 494</title>
@@ -55,11 +55,11 @@
       <enclosure url="https://anchor.fm/s/95e7c8c8/podcast/play/130864100/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F438662994-44100-2-b5465137594c48.mp3" type="audio/mpeg" length="0" />
     </item>
     <item>
-      <title>08 - 100 secondi con Enrico Mentana — Armi all'Ucraina, l'altolà di Salvini spiazza Meloni e spacca la politica italiana in modo trasversale</title>
+      <title>08 - 100 secondi con Enrico Mentana — 100 Secondi Con Mentana - 16-12-2026 18:57</title>
       <guid isPermaLink="false">rassegna-stampa-08</guid>
-      <pubDate>Wed, 16 Dec 2026 11:17:49 +0000</pubDate>
-      <description>100 secondi con Enrico Mentana: Armi all'Ucraina, l'altolà di Salvini spiazza Meloni e spacca la politica italiana in modo trasversale</description>
-      <enclosure url="https://api.spreaker.com/download/episode/77092358/file_radio_5296410_2026_12_16_12_03_mentana.mp3" type="audio/mpeg" length="0" />
+      <pubDate>Wed, 16 Dec 2026 18:19:16 +0000</pubDate>
+      <description>100 secondi con Enrico Mentana: 100 Secondi Con Mentana - 16-12-2026 18:57</description>
+      <enclosure url="https://api.spreaker.com/download/episode/77099847/file_radio_924825393_2026_12_16_19_09_mentana.mp3" type="audio/mpeg" length="0" />
     </item>
     <item>
       <title>09 - TMW News — Ep. 1171 - Monza è diventata una vetrina mercato. Con tanti rischi in vista di gennaio</title>
