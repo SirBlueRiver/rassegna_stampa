@@ -6,32 +6,32 @@
     <language>it-IT</language>
     <link>https://sirblueriver.github.io/rassegna_stampa/</link>
     <item>
-      <title>01 - Capital News — Edizione delle ore 12:00</title>
+      <title>01 - Capital News — Edizione delle ore 18:00</title>
       <guid isPermaLink="false">rassegna-stampa-01</guid>
-      <pubDate>Fri, 18 Dec 2026 11:00:00 +0000</pubDate>
-      <description>Capital News: Edizione delle ore 12:00</description>
-      <enclosure url="https://media.capital.it/2026/12/18/episodes/grnews/grnews_20261218_120000.mp3" type="audio/mpeg" length="0" />
+      <pubDate>Fri, 18 Dec 2026 17:00:00 +0000</pubDate>
+      <description>Capital News: Edizione delle ore 18:00</description>
+      <enclosure url="https://media.capital.it/2026/12/18/episodes/grnews/grnews_20261218_180000.mp3" type="audio/mpeg" length="0" />
     </item>
     <item>
-      <title>02 - Giornale Orario RTL 102.5 — Edizione delle 12</title>
+      <title>02 - Giornale Orario RTL 102.5 — Edizione delle 17</title>
       <guid isPermaLink="false">rassegna-stampa-02</guid>
-      <pubDate>Fri, 18 Dec 2026 10:05:41 +0000</pubDate>
-      <description>Giornale Orario RTL 102.5: Edizione delle 12</description>
-      <enclosure url="https://podcast-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/vod/fdzegGJRtHPH/mp3_128_48000_2.mp3" type="audio/mpeg" length="0" />
+      <pubDate>Fri, 18 Dec 2026 15:04:25 +0000</pubDate>
+      <description>Giornale Orario RTL 102.5: Edizione delle 17</description>
+      <enclosure url="https://podcast-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/vod/8TPzMyAzJeIT/mp3_128_48000_2.mp3" type="audio/mpeg" length="0" />
     </item>
     <item>
-      <title>03 - Il Calcio del Giorno — FLASH ore 12.00: Juventus, Yildiz si candida per la Roma, Milan novità sul futuro di Endrick, Napoli in ritiro anticipato</title>
+      <title>03 - Il Calcio del Giorno — FLASH ore 18.00: Juventus, Spalletti vuole restare, Chiesa chiede la cessione al Liverpool, Inter Luis Henrique verso l'addio</title>
       <guid isPermaLink="false">rassegna-stampa-03</guid>
-      <pubDate>Fri, 18 Dec 2026 09:23:12 +0000</pubDate>
-      <description>Il Calcio del Giorno: FLASH ore 12.00: Juventus, Yildiz si candida per la Roma, Milan novità sul futuro di Endrick, Napoli in ritiro anticipato</description>
-      <enclosure url="https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77128024/podcast_3.mp3" type="audio/mpeg" length="0" />
+      <pubDate>Fri, 18 Dec 2026 16:33:30 +0000</pubDate>
+      <description>Il Calcio del Giorno: FLASH ore 18.00: Juventus, Spalletti vuole restare, Chiesa chiede la cessione al Liverpool, Inter Luis Henrique verso l'addio</description>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77136304/podcast_4.mp3" type="audio/mpeg" length="0" />
     </item>
     <item>
-      <title>04 - Sky TG24 — Sky TG24: le notizie delle 09.13</title>
+      <title>04 - Sky TG24 — Sky TG24: le notizie delle 14.18</title>
       <guid isPermaLink="false">rassegna-stampa-04</guid>
-      <pubDate>Fri, 18 Dec 2026 08:52:19 +0000</pubDate>
-      <description>Sky TG24: Sky TG24: le notizie delle 09.13</description>
-      <enclosure url="https://traffic.megaphone.fm/SIS2306427863.mp3" type="audio/mpeg" length="0" />
+      <pubDate>Fri, 18 Dec 2026 16:00:05 +0000</pubDate>
+      <description>Sky TG24: Sky TG24: le notizie delle 14.18</description>
+      <enclosure url="https://traffic.megaphone.fm/SIS6945843414.mp3" type="audio/mpeg" length="0" />
     </item>
     <item>
       <title>05 - Mister Gadget Daily — 18 Dic: NVIDIA, nuove indagini su rapporti con Megaspeed e possibili violazioni per l’accesso alla Cina</title>
@@ -41,11 +41,11 @@
       <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/NEXTDP7393895512.mp3" type="audio/mpeg" length="0" />
     </item>
     <item>
-      <title>06 - Rai GR1 — GR 1 ore 07:00 del 18/12/2026</title>
+      <title>06 - Rai GR1 — GR 1 ore 13:00 del 18/12/2026</title>
       <guid isPermaLink="false">rassegna-stampa-06</guid>
-      <pubDate>Fri, 18 Dec 2026 06:38:00 +0000</pubDate>
-      <description>Rai GR1: GR 1 ore 07:00 del 18/12/2026</description>
-      <enclosure url="https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/gr1_audiocut/31114742_1800.mp3" type="audio/mpeg" length="0" />
+      <pubDate>Fri, 18 Dec 2026 12:25:00 +0000</pubDate>
+      <description>Rai GR1: GR 1 ore 13:00 del 18/12/2026</description>
+      <enclosure url="https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/gr1_audiocut/31117490_1800.mp3" type="audio/mpeg" length="0" />
     </item>
     <item>
       <title>07 - Gong! — KIRBY AND THE WORLD BEYOND: Trailer, Data e il caso della Game Key Card | Episodio 494</title>
@@ -55,11 +55,11 @@
       <enclosure url="https://anchor.fm/s/95e7c8c8/podcast/play/130864100/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F438662994-44100-2-b5465137594c48.mp3" type="audio/mpeg" length="0" />
     </item>
     <item>
-      <title>08 - 100 secondi con Enrico Mentana — Inverno demografico e naufragio a Lampedusa: l'Italia di fronte alla questione migratoria</title>
+      <title>08 - 100 secondi con Enrico Mentana — Strage di migranti in mare, a una settimana dal Natale il dramma dell'accoglienza e il bisogno di lavoratori stranieri</title>
       <guid isPermaLink="false">rassegna-stampa-08</guid>
-      <pubDate>Fri, 18 Dec 2026 11:19:03 +0000</pubDate>
-      <description>100 secondi con Enrico Mentana: Inverno demografico e naufragio a Lampedusa: l'Italia di fronte alla questione migratoria</description>
-      <enclosure url="https://api.spreaker.com/download/episode/77129638/file_radio_698609430_2026_12_18_12_01_mentana.mp3" type="audio/mpeg" length="0" />
+      <pubDate>Fri, 18 Dec 2026 17:18:45 +0000</pubDate>
+      <description>100 secondi con Enrico Mentana: Strage di migranti in mare, a una settimana dal Natale il dramma dell'accoglienza e il bisogno di lavoratori stranieri</description>
+      <enclosure url="https://api.spreaker.com/download/episode/77136754/file_radio_961675874_2026_12_18_17_05_mentana.mp3" type="audio/mpeg" length="0" />
     </item>
     <item>
       <title>09 - TMW News — Ep. 1171 - Monza è diventata una vetrina mercato. Con tanti rischi in vista di gennaio</title>
